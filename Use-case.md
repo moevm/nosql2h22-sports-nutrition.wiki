@@ -39,7 +39,7 @@
 Продукт ещё не добавлен в систему, тогда пользователь одновременно создаст запись о продукте и прикрепит к нужному поставщику
 
 
-## [Макет](https://drive.google.com/file/d/1jj4TKaDo2yhr--6JbR-FBAs-r1DbLGay/view?usp=sharing)
+## [Макет](https://drive.google.com/drive/folders/1xfEwKeGoPg7joHTsghI44RHgCwiLHQD6)
 ![sports_nutrition](https://user-images.githubusercontent.com/54929583/197334709-1add54b9-a14d-4c64-bc50-407bc9e611a6.png)
 
 
